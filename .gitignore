@@ -1,0 +1,74 @@
+# Kotlin / Gradle
+.gradle/
+**/build/
+.out/
+out/
+.kotlinc/
+.kotlin/
+
+# Java / Kotlin tooling
+.classpath
+.project
+.settings/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+logs/
+**/logs/
+.tmp/
+tmp/
+**/tmp/
+
+# Coverage / reports
+coverage/
+**/reports/
+*.lcov
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Redis persistence files (from local/dev runs)
+*.rdb
+*.aof
+appendonly.aof
+appendonly*.manifest
+
+# Docker (local)
+docker-compose.override.yml
+.docker/
+**/.docker/
+docker-data/
+
+# Gradle Wrapper (keep wrapper files tracked)
+!gradle/wrapper/
+!gradlew
+!gradlew.bat
+
+# Mac Finder
+.AppleDouble
+.LSOverride
+
+# Node/npm (if any tooling scripts exist)
+node_modules/
+
+# JetBrains HTTP client requests
+.idea/httpRequests/
+
+# Test results
+**/test-results/
+**/build/test-results/
